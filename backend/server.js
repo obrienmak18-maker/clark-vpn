@@ -23,6 +23,7 @@ app.use(morgan('dev'));
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/servers', require('./routes/servers'));
 app.use('/api/users', require('./routes/users'));
+app.use('/api/audio', require('./routes/audio/audioRoutes'));
 
 app.get('/', (req, res) => {
   res.send('Clark VPN API is running...');
